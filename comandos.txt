@@ -9,3 +9,9 @@ checkout HEAD: para poner la cabecera en el comit en el que te encuentras
 reset --hard: para irse a un commit borrando los posteriores
 reflog: nos da todos los logs que ha habido
 tag $nombre:etiqueta de un commit importante
+
+
+            *branches*
+
+branch $name: crear una rama 
+switch $branchname: cambia a una rama 
