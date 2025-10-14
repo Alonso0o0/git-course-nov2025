@@ -1,0 +1,11 @@
+add: para añadir a stages files
+commit: para capturar imagen
+reset: no se para que este
+log: para enseñar todos los comits hechos (--graph --oneline --decorate)
+config: guardar configuracion(--global (alias.$name  user.email user.name))
+diff: enseña lo que se a cambiado en relacion a la ultima foto
+checkout: para moverse por el tiempo
+checkout HEAD: para poner la cabecera en el comit en el que te encuentras
+reset --hard: para irse a un commit borrando los posteriores
+reflog: nos da todos los logs que ha habido
+tag:etiqueta de un commit importante
