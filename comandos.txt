@@ -16,3 +16,4 @@ tag $nombre:etiqueta de un commit importante
 branch $name: crear una rama 
 switch $branchname: cambia a una rama 
 merge $branchname: combinar dos ramas, el nuevo comit se añade a la rama en la que te encuentras, en caso de que haya un conflicto te lo señala, y se pone en estado de conflicto, lo que tienes que hacer es resolver con la opcion mas optima de las dos que te da y hacer un commit (este comit hara el merge con tus conflictos resueltos)
+stash: un commit temporal que te permite cambiar de rama sin que se pierda lo no comiteado
