@@ -19,3 +19,5 @@ merge $branchname: combinar dos ramas, el nuevo comit se añade a la rama en la 
 stash: un commit temporal que te permite cambiar de rama sin que se pierda lo no comiteado
 
 stash pop: recuperar el stash anterior, se eliminará
+
+stash drop: borrar el ultimo stash
