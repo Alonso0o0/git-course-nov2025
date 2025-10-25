@@ -21,3 +21,7 @@ stash: un commit temporal que te permite cambiar de rama sin que se pierda lo no
 stash pop: recuperar el stash anterior, se eliminará
 
 stash drop: borrar el ultimo stash
+
+git branch -d $branchname: elimina la rama de dicho nombre
+
+para combinar ramas: unimos mediante un merge y eliminamos
